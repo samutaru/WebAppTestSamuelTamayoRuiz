@@ -1,0 +1,14 @@
+{
+"name": "yjs-robots-demo",
+"version": "1.0.0",
+"type": "module",
+"scripts": {
+"start": "node server.js & node robots.js"
+},
+"dependencies": {
+"ws": "^8.12.0",
+"yjs": "^13.5.55",
+"y-websocket": "^1.4.5",
+"uuid": "^9.0.0"
+}
+}
